@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Chef - Contact</title>
+</head>
+
+<body>
+
+    <!-- En-tête et navigation -->
+    <header>
+        <div class="logo">
+            <h1>Top Chef</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="page1.html">Accueil</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="reservation.html">Réservation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Introduction -->
+        <section class="contact-intro">
+            <h2>Contactez-nous</h2>
+
+            <p>
+                Vous avez une question ou une suggestion ?
+                Notre équipe est à votre disposition.
+            </p>
+        </section>
+
+        <!-- Informations de contact -->
+        <section class="contact-informations">
+
+            <h2>Nos coordonnées</h2>
+
+            <div class="infos">
+
+                <article class="info">
+                    <h3>Adresse</h3>
+                    <p>Tunis, Tunisie</p>
+                </article>
+
+                <article class="info">
+                    <h3>Téléphone</h3>
+                    <a href="tel:+21699933555">
+                        +216 99 933 555
+                    </a>
+                </article>
+
+                <article class="info">
+                    <h3>Email</h3>
+                    <a href="mailto:top_chef@gmail.com">
+                        top_chef@gmail.com
+                    </a>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Horaires d'ouverture -->
+        <section class="contact-horaires">
+
+            <h2>Nos horaires d'ouverture</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Jour</th>
+                        <th>Ouverture</th>
+                        <th>Fermeture</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Lundi - Vendredi</td>
+                        <td>11h00</td>
+                        <td>22h00</td>
+                    </tr>
+
+                    <tr>
+                        <td>Samedi - Dimanche</td>
+                        <td>11h00</td>
+                        <td>23h00</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        <!-- Formulaire de contact -->
+        <section class="contact-formulaire">
+
+            <h2>Envoyez-nous un message</h2>
+
+            <form action="#" method="post">
+
+                <div class="form-group">
+                    <label for="nom">Nom complet :</label>
+
+                    <input type="text"
+                           id="nom"
+                           name="nom"
+                           placeholder="Votre nom complet"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Adresse email :</label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Votre adresse email"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telephone">Téléphone :</label>
+
+                    <input type="tel"
+                           id="telephone"
+                           name="telephone"
+                           placeholder="Votre numéro de téléphone">
+                </div>
+
+                <div class="form-group">
+                    <label for="sujet">Sujet :</label>
+
+                    <select id="sujet" name="sujet" required>
+                        <option value="">Choisir un sujet</option>
+                        <option value="information">Information</option>
+                        <option value="reservation">Réservation</option>
+                        <option value="suggestion">Suggestion</option>
+                        <option value="reclamation">Réclamation</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Votre message :</label>
+
+                    <textarea id="message"
+                              name="message"
+                              rows="6"
+                              placeholder="Écrivez votre message ici..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="btn">
+                    Envoyer
+                </button>
+
+                <button type="reset" class="btn">
+                    Effacer
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+
+        <div class="coordonnees">
+            <h3>Top Chef</h3>
+            <p>Adresse : Tunis, Tunisie</p>
+            <p>Téléphone : +216 99 933 555</p>
+            <p>Email : top_chef@gmail.com</p>
+        </div>
+
+        <div class="horaires">
+            <h3>Horaires d'ouverture</h3>
+            <p>Lundi - Vendredi : 11h - 22h</p>
+            <p>Samedi - Dimanche : 11h - 23h</p>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2026 Top Chef - Tous droits réservés.</p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
