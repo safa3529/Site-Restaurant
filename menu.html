@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 
@@ -6,9 +7,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Top Chef - Menu</title>
 </head>
+<style>
+    .plat img {
+        width: 300px;
+        height: 200px;
+        object-fit: cover;
+    }
+</style>
 
 <body>
 
+    <!-- En-tête et navigation -->
     <header>
         <div class="logo">
             <h1>Top Chef</h1>
@@ -18,8 +27,8 @@
             <ul>
                 <li><a href="page1.html">Accueil</a></li>
                 <li><a href="menu.html">Menu</a></li>
-                <li><a href="about.html">À propos</a></li>
                 <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">À propos</a></li>
                 <li><a href="reservation.html">Réservation</a></li>
             </ul>
         </nav>
@@ -27,30 +36,185 @@
 
     <main>
 
+        <!-- Présentation du menu -->
         <section class="menu-intro">
             <h2>Notre Menu</h2>
-            <p>Découvrez nos délicieux plats préparés avec passion.</p>
+            <p>
+                Découvrez nos délicieux plats préparés
+                avec passion et des ingrédients frais.
+            </p>
         </section>
 
-        <section class="entrees">
+        <!-- Navigation entre les catégories -->
+        <nav class="menu-categories">
+            <ul>
+                <li><a href="#entrees">Entrées</a></li>
+                <li><a href="#plats">Plats principaux</a></li>
+                <li><a href="#desserts">Desserts</a></li>
+                <li><a href="#boissons">Boissons</a></li>
+            </ul>
+        </nav>
+
+        <!-- Section des entrées -->
+        <section class="categorie" id="entrees">
+
+            <h2>Nos entrées</h2>
+
+            <div class="plats">
+
+                <article class="plat">
+                    <img src="images/salade-cesar.jpg" alt="Salade César">
+                    <h3>Salade César</h3>
+                    <p>Salade verte, poulet, parmesan et croûtons.</p>
+                    <span class="prix">15 DT</span>
+                </article>
+
+                <article class="plat">
+                    <img src="images/salade-tunisienne.jpg" alt="Salade tunisienne">
+                    <h3>Salade tunisienne</h3>
+                    <p>Tomates, concombres, oignons et thon.</p>
+                    <span class="prix">10 DT</span>
+                </article>
+
+                <article class="plat">
+                    <img src="images/soupe.jpg" alt="Soupe du jour">
+                    <h3>Soupe du jour</h3>
+                    <p>Soupe maison préparée avec des légumes frais.</p>
+                    <span class="prix">8 DT</span>
+                </article>
+
+            </div>
 
         </section>
 
-        <section class="plats-principaux">
+        <!-- Section des plats principaux -->
+        <section class="categorie" id="plats">
+
+            <h2>Nos plats principaux</h2>
+
+            <div class="plats">
+
+                <article class="plat">
+                    <img src="images/pizza.jpg" alt="Pizza Margherita">
+                    <h3>Pizza Margherita</h3>
+                    <p>Tomates fraîches, mozzarella et basilic.</p>
+                    <span class="prix">18 DT</span>
+                </article>
+
+                <article class="plat">
+                    <img src="images/poulet.jpg" alt="Poulet grillé">
+                    <h3>Poulet grillé</h3>
+                    <p>Poulet mariné accompagné de légumes.</p>
+                    <span class="prix">25 DT</span>
+                </article>
+
+                <article class="plat">
+                    <img src="images/pates.jpg" alt="Pâtes carbonara">
+                    <h3>Pâtes carbonara</h3>
+                    <p>Pâtes accompagnées d'une sauce onctueuse.</p>
+                    <span class="prix">22 DT</span>
+                </article>
+
+            </div>
 
         </section>
 
-        <section class="desserts">
+        <!-- Section des desserts -->
+        <section class="categorie" id="desserts">
+
+            <h2>Nos desserts</h2>
+
+            <div class="plats">
+
+                <article class="plat">
+                    <img src="images/fondantjpg.jpg" alt="Fondant au chocolat">
+                    <h3>Fondant au chocolat</h3>
+                    <p>Dessert gourmand au chocolat fondant.</p>
+                    <span class="prix">12 DT</span>
+                </article>
+
+                <article class="plat">
+                    <img src="images/tiramisu.jpg" alt="Tiramisu">
+                    <h3>Tiramisu</h3>
+                    <p>Dessert italien au café et mascarpone.</p>
+                    <span class="prix">14 DT</span>
+                </article>
+
+                <article class="plat">
+                    <img src="images/crepe.jpg" alt="Crêpe au chocolat">
+                    <h3>Crêpe au chocolat</h3>
+                    <p>Crêpe garnie de chocolat fondant.</p>
+                    <span class="prix">10 DT</span>
+                </article>
+
+            </div>
 
         </section>
 
-        <section class="boissons">
+        <!-- Section des boissons -->
+        <section class="categorie" id="boissons">
 
+            <h2>Nos boissons</h2>
+
+            <div class="plats">
+
+                <article class="plat">
+                    <img src="images/jus-orange.jpg" alt="Jus d'orange">
+                    <h3>Jus d'orange</h3>
+                    <p>Jus d'orange frais et naturel.</p>
+                    <span class="prix">7 DT</span>
+                </article>
+
+                <article class="plat">
+                    <img src="images/citronnade.jpg" alt="Citronnade">
+                    <h3>Citronnade</h3>
+                    <p>Boisson rafraîchissante au citron.</p>
+                    <span class="prix">6 DT</span>
+                </article>
+
+                <article class="plat">
+                    <img src="images/cafe.jpg" alt="Café">
+                    <h3>Café</h3>
+                    <p>Café chaud et aromatique.</p>
+                    <span class="prix">4 DT</span>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Section réservation -->
+        <section class="reservation">
+            <h2>Envie de déguster nos spécialités ?</h2>
+
+            <p>Réservez votre table chez Top Chef.</p>
+
+            <a href="reservation.html" class="btn">
+                Réserver maintenant
+            </a>
         </section>
 
     </main>
 
+    <!-- Pied de page -->
     <footer>
+
+        <div class="coordonnees">
+            <h3>Top Chef</h3>
+            <p>Adresse : Tunis, Tunisie</p>
+            <p>Téléphone : +216 99 933 555</p>
+            <p>Email : top_chef@gmail.com</p>
+        </div>
+
+        <div class="horaires">
+            <h3>Horaires d'ouverture</h3>
+            <p>Lundi - Vendredi : 11h - 22h</p>
+            <p>Samedi - Dimanche : 11h - 23h</p>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2026 Top Chef - Tous droits réservés.</p>
+        </div>
 
     </footer>
 
